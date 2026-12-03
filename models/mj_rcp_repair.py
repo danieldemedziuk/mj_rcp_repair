@@ -69,7 +69,9 @@ REQUIRED_VERSIONS = {
 # folded into their Axxx-E-<code> account. A038 (sales, 06.10.2026) and
 # A012 (project management, 14.10.2026). The first entry is where a missing
 # offer-project account is created.
-MERGED_COST_CENTRES = ('A038', 'A012', 'A056')
+# A034 (marketing, decision of 03.12.2026): Karina Dołęga's E-account into
+# A034-E-KD003-KDOLEGA - migrations/17.0.1.21.0.
+MERGED_COST_CENTRES = ('A038', 'A012', 'A056', 'A034')
 # Cost centres run by one person, whose centre account becomes that person's
 # only account (decision of 25.11.2026: the technical director). The centre
 # account is recoded to Axxx-E-<E-code> - keeping its CMP pool, its history
